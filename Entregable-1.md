@@ -7,7 +7,7 @@ En la página web deseamos presentar productos sostenibles del uso diario con su
 El beneficio que genera el equipo de WECOP es el de generar consciencia de la cantidad de CO2 que emiten los productos a diario y la oportunidad que se tiene de reducirlo. Con un objetivo a largo plazo de reducir los gases de efecto invernadero que se emiten a la atmósfera. 
 
 ## 3. Diagrama de clases
-![Diagrama de Clases WECOP](https://github.com/fedexperez/WECOP/blob/master/docs/TiendaSostenible.png)
+![Diagrama de Clases WECOP](https://github.com/fedexperez/WECOP/blob/master/docs/TiendaSostenible.jpg)
 
 ## 4. Diagrama de arquitectura
 ![Diagrama de Arquitectura WECOP](https://github.com/fedexperez/WECOP/blob/master/docs/DiagramaArquitectura.jpg)
