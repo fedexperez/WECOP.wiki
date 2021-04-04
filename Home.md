@@ -1,4 +1,4 @@
-# Welcome to the WECOP wiki! :blond_haired_person: :green_haired_woman: :person_bald:
+# Welcome to the WECOP wiki! :blond_haired_person: :woman: :person_bald:
     
 El equipo de WECOP esta conformado por Catalina Lopez Roldan, Federico Pérez Morales y Andrés Dario Chaves, los cuales mediante el siguiente documento les dará a conocer con mayor claridad detalles del proyecto en el cual se está trabajando.
 
