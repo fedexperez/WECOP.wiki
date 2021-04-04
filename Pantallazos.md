@@ -6,7 +6,7 @@
 ![SearchBar2](https://github.com/fedexperez/WECOP/blob/master/docs/pantallazos/SearchBar2.png)
 
 
-# Emision Calculator
+# Emission Calculator
 ### Before
 ![EmisionCalculator1](https://github.com/fedexperez/WECOP/blob/master/docs/pantallazos/EmisionCalculator1.png)
 
