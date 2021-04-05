@@ -11,3 +11,4 @@ La funcionalidad permite hacer un filtro en los "Eco Products" mostrados al usua
 Como funcionalidad interesante de esta página con productos ecologicos, queremos que el usuario sepa de cuanto CO2 está salvando al planeta, por lo cuál hacemos una comparación entre la cantidad de CO2 que produce el consumir un producto no ecologico en su vida util, con la cantidad de CO2 que se genera al producir un producto ecologico y su vida util.
 
 ## Funcionalidad 4 - Reviews
+La funcionalidad permite hacer un filtro en las "Reviews" mostrados al usuarios, unos ejemplos de estos filtros pueden ser: mostrar todos las reviews, las reviews de 5 estrellas, 4 estrellas, etc...
