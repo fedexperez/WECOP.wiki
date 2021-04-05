@@ -1,3 +1,3 @@
 # Guía de estilo de programación de WECOP
 Se estan usando todos los lineamientos de [CodeSniffer](https://github.com/squizlabs/PHP_CodeSniffer) como guia de estilo de este proyecto.
-Se esta omitiendo alguna documentacion de funciones, debido a que se puede obviar lo que hace la funcion.
+Se esta omitiendo alguna documentacion de funciones, debido a que se puede obviar lo que hace la funcion. Además decidimos hacer uso de comillas simples para el código en php y blade, y comillas dobles solo para el HTML.
