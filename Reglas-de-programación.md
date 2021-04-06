@@ -15,6 +15,7 @@
  - No deje declarado cosas que no se están usando en los controladores.
  - Cada controlador creado o modificado debe de tener documentado su autor.
 
+
 ## Reglas para vistas
  - Todas las vistas deben ser Blade.
  - Nunca abra y cierre php dentro de las vistas.
